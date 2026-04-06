@@ -1,0 +1,4 @@
+Hello, Python File I/O! This is the first line.
+ This is the second line written as part of the same
+ And this is the third line.
+ And finally the four line in the row
